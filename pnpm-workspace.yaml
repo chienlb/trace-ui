@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+  "@tailwindcss/oxide": true
+
+overrides:
+  rollup: npm:@rollup/wasm-node@^4.35.0
